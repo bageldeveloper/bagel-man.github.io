@@ -85,12 +85,7 @@
     <lastmod>2025-10-11</lastmod>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://bagelcomics.com/games/minecraft/index.html</loc>
-    <lastmod>2026-11-09</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
+<url>
     <loc>https://bagelcomics.com/games/minecrap/index.html</loc>
     <lastmod>2025-10-11</lastmod>
     <priority>0.7</priority>
@@ -1633,6 +1628,31 @@
   <url>
     <loc>https://bagelcomics.com/games/megaman-x8/index.html</loc>
     <lastmod>2026-10-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagelcomics.com/games/minecraft/1-5-2/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagelcomics.com/games/minecraft/1-8-8/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagelcomics.com/games/minecraft/1-12-2/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagelcomics.com/games/minecraft/26-2/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagelcomics.com/games/minecraft/26-3/</loc>
+    <lastmod>2026-11-20</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

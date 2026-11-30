@@ -1,8 +1,9 @@
 (function configureGameAds() {
+  const noAds = window.NO_ADS === true;
   const DESKTOP_MIN_WIDTH = 901;
   const RAIL_GAP = 16;
   const NO_FILL_TIMEOUT_MS = 10000;
-  const debugAds = window.DEBUG_ADS === true;
+  const debugAds = !noAds && window.DEBUG_ADS === true;
   const mobileQuery = window.matchMedia("(max-width: 767px)");
 
   if (debugAds) document.documentElement.classList.add("debug-ads");
@@ -114,6 +115,7 @@
   }
 
   function positionSideAds() {
+    if (noAds) return;
     if (!gameArea || !gameWindow) {
       initializeUtilityAds();
       return;
@@ -196,7 +198,7 @@
     layoutFrame = window.requestAnimationFrame(updateLayout);
   }
 
-  [...leftRails, ...rightRails].forEach(observeRail);
+  if (!noAds) [...leftRails, ...rightRails].forEach(observeRail);
   updateLayout();
   window.addEventListener("scroll", keepFooterClearOfContent, { passive: true });
   window.addEventListener("resize", scheduleLayout);

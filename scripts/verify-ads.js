@@ -1,12 +1,15 @@
 const fs = require("fs");
 const path = require("path");
+const vm = require("vm");
+const assert = require("assert/strict");
 
 const root = path.resolve(__dirname, "..");
-const assetVersionPattern = "(?:20260921-5|20260924-[1-3])";
+const assetVersionPattern = "(?:20260921-5|20260924-[1-3]|20261129)";
 
 function walk(directory) {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
-    if ([".git", "node_modules"].includes(entry.name)) return [];
+    if ([".git", "node_modules"].includes(entry.name) ||
+        (directory === root && entry.name === "dist")) return [];
     const fullPath = path.join(directory, entry.name);
     return entry.isDirectory() ? walk(fullPath) : [fullPath];
   });
@@ -23,7 +26,7 @@ for (const file of gamePages) {
   const relative = path.relative(root, file);
   const count = pattern => (html.match(pattern) || []).length;
   const legacyGameAdSdkIndex = html.indexOf("imasdk.googleapis.com/js/sdkloader/ima3.js");
-  const adsenseLoaderIndex = html.indexOf("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js");
+  const adsenseLoaderIndex = html.indexOf("js/site-ads.js");
   const adLayoutIndex = html.indexOf("js/ad-layout.js");
   const checks = {
     banner: count(/game-ad--banner/g),
@@ -39,7 +42,7 @@ for (const file of gamePages) {
     versionedMainCss: count(new RegExp(`css/main\\.css\\?v=${assetVersionPattern}`, "g")),
     adsenseUnits: count(/<ins class="adsbygoogle"/g),
     blockAdsenseUnits: count(/<ins class="adsbygoogle" style="display:block"/g),
-    adsenseLoaders: count(/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js/g)
+    adsenseLoaders: count(/js\/site-ads\.js/g)
   };
   const safeLegacySdkOrder = legacyGameAdSdkIndex === -1 ||
     (adsenseLoaderIndex > legacyGameAdSdkIndex && adsenseLoaderIndex < adLayoutIndex);
@@ -61,9 +64,38 @@ const globalBlockAds = walk(root)
 
 if (globalBlockAds.length) failures.push(`Remaining block-ads feature references: ${globalBlockAds.join(", ")}`);
 
+// Shared links must suppress ad requests before the rest of the page runs.
+const loader = fs.readFileSync(path.join(root, "js/site-ads.js"), "utf8");
+for (const [search, disabled] of [
+  ["", false], ["?game=run", false], ["?no-ads", true],
+  ["?no-ads=1", true], ["?game=run&no-ads", true], ["?=no-ads", true]
+]) {
+  const appended = [];
+  const classes = [];
+  const window = { location: { search } };
+  vm.runInNewContext(loader, {
+    window, URLSearchParams,
+    document: {
+      documentElement: { classList: { add: value => classes.push(value) } },
+      createElement: tag => ({ tag }),
+      head: { appendChild: element => appended.push(element) }
+    }
+  });
+  assert.equal(window.NO_ADS, disabled, search);
+  assert.equal(appended.filter(node => node.tag === "script").length, disabled ? 0 : 1, search);
+  assert.equal(classes.includes("no-ads"), disabled, search);
+}
+
+for (const file of walk(root).filter(file => file.endsWith(".html"))) {
+  const html = fs.readFileSync(file, "utf8");
+  if (html.includes("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js")) {
+    failures.push(`Unconditional ad loader: ${path.relative(root, file)}`);
+  }
+}
+
 if (failures.length) {
   console.error(failures.join("\n"));
   process.exit(1);
 }
 
-console.log(`Verified ${gamePages.length} game pages: three-slot responsive left/right rails, one lower banner, and one mobile footer each; no block-ads feature remains.`);
+console.log(`Verified ${gamePages.length} game pages and shared ?no-ads links; no block-ads button remains.`);

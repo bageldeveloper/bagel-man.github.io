@@ -169,7 +169,7 @@ fs.mkdirSync(target("offline-assets"), { recursive: true });
 fs.writeFileSync(target("offline-assets/offline-font.css"), `@font-face { font-family: "BebasNeueRegular"; src: url("/css/BebasNeue-webfont.woff") format("woff"); font-display: swap; }\nbody, body button, body input, body textarea, body select { font-family: "Nunito", "BebasNeueRegular", system-ui, sans-serif !important; }\n`);
 
 function sanitizeHtml(html) {
-  html = html.replace(/<script[^>]+(?:googletagmanager|googlesyndication|code\.jquery)[^>]*><\/script>\s*/gi, "");
+  html = html.replace(/<script[^>]+(?:googletagmanager|googlesyndication|site-ads\.js|code\.jquery)[^>]*><\/script>\s*/gi, "");
   html = html.replace(/<link[^>]+(?:fonts\.googleapis|preconnect)[^>]*>\s*/gi, "");
   html = html.replace(/<a[^>]+instagram[^>]*>[\s\S]*?<\/a>/gi, "");
   html = html.replace(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>\s*/gi, "");
@@ -233,7 +233,7 @@ for (const file of ["announcements.js", "js/chat.js", "libs/Detector.js"]) {
   const absolute = target(file);
   if (!fs.existsSync(absolute)) continue;
   let content = fs.readFileSync(absolute, "utf8");
-  content = content.replace(/<script[^>]+(?:code\.jquery|googletagmanager|googlesyndication)[^>]*><\/script>\s*/gi, "");
+  content = content.replace(/<script[^>]+(?:code\.jquery|googletagmanager|googlesyndication|site-ads\.js)[^>]*><\/script>\s*/gi, "");
   if (file === "announcements.js") content = content.replace(/(?:https?|wss?):\/\/[^\s'\"<>]+/gi, "").replaceAll("oldindex.html", "index.html");
   if (file === "libs/Detector.js") content = content.replace(/https?:\/\/[^\s'\"<>]+/gi, "");
   fs.writeFileSync(absolute, content);

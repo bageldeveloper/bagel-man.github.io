@@ -834,7 +834,57 @@ const gamersgaming = {
     "Minecraft": {
         "name": "Minecraft",
         "description": "Minecraft runs in your browser through Eaglercraft, so you can build, explore, and survive without installing anything. Choose Minecraft 1.5.2, 1.8.8, 1.12.2, 26.2, or 26.3 from the version menu, then start your adventure. Each version keeps its worlds separately, so a world made in one version will not show up in another.\n\nThe standard keys apply: W, A, S, and D to move, the mouse to look around, Space to jump, and E to open your inventory. Start by gathering wood and basic materials, craft your first tools, and build a simple shelter before night, when hostile mobs appear. From there, mining, farming, and exploring are all up to you.\n\nBecause the versions differ in what they offer, pick the one that matches what you want. Older versions feel simpler and more classic, while newer ones add more to craft and discover.",
-        "metaDescription": "Play Minecraft on Bagel Comics. Choose Eaglercraft 1.5.2, 1.8.8, 1.12.2, 26.2, or 26.3, then build, explore, and survive in your browser.",
+        "seoTitle": "Play Minecraft Online Free | Bagel Comics",
+        "metaDescription": "Play Minecraft online free through Eaglercraft. Choose a browser version, build and explore worlds, and join Bagelcraft multiplayer in 1.12.2.",
+        "genre": "Adventure",
+        "sections": [
+            {
+                "heading": "What is Eaglercraft?",
+                "body": "Eaglercraft is the browser-based Minecraft experience used on this page. It lets you open a supported version directly from the Play button, without installing a separate launcher."
+            },
+            {
+                "heading": "Minecraft version differences",
+                "body": "Each listed version has its own game client and keeps saved worlds separately. Choose an older version for a more classic experience or a newer one when you want the features available in that client."
+            },
+            {
+                "heading": "Controls",
+                "body": "Use W, A, S, and D to move, the mouse to look around, Space to jump, and E to open the inventory. Click inside the game after it opens if keyboard input is not reaching it."
+            },
+            {
+                "heading": "Join the Bagelcraft multiplayer server",
+                "body": "Minecraft 1.12.2 players can use the Multiplayer menu to connect to the Bagelcraft server at wss://bagelcraft.net."
+            }
+        ],
+        "faq": [
+            {
+                "question": "Can I play Minecraft without installing it?",
+                "answer": "Yes. Select a version and press Play game to open the Eaglercraft client in your browser."
+            },
+            {
+                "question": "Which Minecraft version should I choose?",
+                "answer": "Choose the version that matches the experience or server you want. Saved worlds are separate for each version."
+            },
+            {
+                "question": "How do I join Bagelcraft?",
+                "answer": "Open Minecraft 1.12.2, choose Multiplayer, and enter wss://bagelcraft.net as the server address."
+            },
+            {
+                "question": "What are the Minecraft controls?",
+                "answer": "Use W, A, S, and D to move, the mouse to look, Space to jump, and E to open the inventory."
+            },
+            {
+                "question": "Why is my saved world missing after switching versions?",
+                "answer": "Each listed Eaglercraft version stores its worlds separately, so a world from one version does not appear in another."
+            }
+        ],
+        "versions": [
+            { "id": "1.5.2", "label": "Minecraft 1.5.2", "slug": "1-5-2", "client": "clients/1.5.2.html", "seoTitle": "Minecraft 1.5.2 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 1.5.2 online free through Eaglercraft. Build, explore, and survive in a classic browser-based Minecraft version.", "paragraph": "Play Minecraft 1.5.2 through Eaglercraft in your browser. This classic version keeps its own saved worlds, so select it when you want to return to its earlier Minecraft experience." },
+            { "id": "1.8.8", "label": "Minecraft 1.8.8", "slug": "1-8-8", "client": "../minecrap/game.html", "seoTitle": "Minecraft 1.8.8 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 1.8.8 online free through Eaglercraft. Open the browser game, build a world, and explore without a separate install.", "paragraph": "Play Minecraft 1.8.8 through Eaglercraft in your browser. Its worlds are stored separately from the other versions on this page, so choose it for its own Minecraft experience." },
+            { "id": "1.12.2", "label": "Minecraft 1.12.2", "slug": "1-12-2", "client": "clients/1.12.2.html", "seoTitle": "Minecraft 1.12.2 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 1.12.2 online free through Eaglercraft. Build and explore in your browser or join Bagelcraft at wss://bagelcraft.net.", "paragraph": "Play Minecraft 1.12.2 through Eaglercraft in your browser. Build, explore, and survive in a version that can also connect to the Bagelcraft multiplayer server at wss://bagelcraft.net." },
+            { "id": "26.2", "label": "Minecraft 26.2", "slug": "26-2", "client": "clients/26.2.html", "seoTitle": "Minecraft 26.2 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 26.2 online free through Eaglercraft. Launch this browser-based version to build, explore, and save separate worlds.", "paragraph": "Play Minecraft 26.2 through Eaglercraft in your browser. Its saved worlds remain separate from the other choices, letting you explore this version independently." },
+            { "id": "26.3", "label": "Minecraft 26.3", "slug": "26-3", "client": "clients/26.3.html", "seoTitle": "Minecraft 26.3 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 26.3 online free through Eaglercraft. Open this browser version to build, explore, and survive without an install.", "paragraph": "Play Minecraft 26.3 through Eaglercraft in your browser. Choose it to build and explore in this version while keeping its saved worlds separate from the others." }
+        ],
+        "relatedGames": ["megamanX8", "jimmy", "phobia"],
         "url": "games/minecraft/index.html",
         "image": "thumbnails/minecraft15.jpg",
         "tags": ["adventure", "simulation", "shooter", "action", "platformer", "strategy", "favorite", "console"]
@@ -2526,6 +2576,23 @@ const gamersgaming = {
     */
 }
 
+// Optional SEO fields deliberately resolve here so catalog entries can remain concise.
+// Templates and static-page generators should use this instead of reading fields directly.
+function getGameSeo(game) {
+  const description = String(game.description || game.paragraph || "Play this game online on Bagel Comics.").replace(/\s+/g, " ").trim();
+  const title = String(game.name || "Game").trim();
+  const genre = game.genre || (Array.isArray(game.tags) && game.tags[0]) || "Games";
+  return {
+    seoTitle: game.seoTitle || `Play ${title} Online Free | Bagel Comics`,
+    metaDescription: game.metaDescription || description.slice(0, 155),
+    genre: genre.charAt(0).toUpperCase() + genre.slice(1),
+    sections: Array.isArray(game.sections) ? game.sections : [],
+    faq: Array.isArray(game.faq) ? game.faq : [],
+    versions: Array.isArray(game.versions) ? game.versions : [],
+    relatedGames: Array.isArray(game.relatedGames) ? game.relatedGames : []
+  };
+}
+
 /*
 Tag vocabulary (matches the sidebar categories plus site collections):
   adventure, puzzle, simulation, shooter, tower-defense, racing, sports, action, platformer, strategy,
@@ -2534,5 +2601,5 @@ Keep tags specific: 2-4 per game. A tag on nearly every game makes its category 
 */
 
 if (typeof module !== 'undefined') {
-  module.exports = { gamersgaming };
+  module.exports = { gamersgaming, getGameSeo };
 }

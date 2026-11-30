@@ -1,4 +1,5 @@
 (function configureCatalogAds() {
+  if (window.NO_ADS) return;
   if (window.DEBUG_ADS !== true) return;
 
   document.documentElement.classList.add("debug-ads");

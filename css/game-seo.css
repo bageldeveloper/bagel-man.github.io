@@ -38,6 +38,23 @@
   width: var(--x8-player-width);
   max-width: 100%;
 }
+.game-seo-page .game-breadcrumbs,
+.game-seo-page .game-seo-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0;
+  color: var(--text, #edf2f4);
+  text-align: left;
+}
+.game-seo-page .game-breadcrumbs { display: flex; gap: .5rem; font-size: .9rem; }
+.game-seo-page .game-breadcrumbs a,
+.game-seo-page .game-seo-content a { color: var(--accent, #78e08f); }
+.game-seo-page .game-seo-content h2 { margin: 1.75rem 0 .5rem; font-size: 1.3rem; }
+.game-seo-page .game-seo-content p,
+.game-seo-page .game-seo-content dd { margin: 0; line-height: 1.7; }
+.game-seo-page .game-seo-content dt { margin-top: 1rem; font-weight: 700; }
+.game-seo-page .game-seo-content ul { margin: .5rem 0 0; padding-left: 1.25rem; }
 html:has(> .game-seo-frame-page),
 html:has(> .game-seo-canvas-page) { height: auto; overflow: auto; }
 body.game-seo-frame-page,

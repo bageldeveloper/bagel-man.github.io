@@ -2878,12 +2878,51 @@ html .game-ad[hidden] { display: none !important; }
 
 /* Reserve the header and page gutters so the complete game stays on-screen. */
 .main-content .game-window-container {
+    --game-aspect-ratio: 4 / 3;
     --game-viewport-top: var(--topbar-height);
     --game-layout-offset: 3.25rem;
     --game-viewport-gap: clamp(0.75rem, 2.5dvh, 1.625rem);
     --game-viewport-inline-limit: calc(
-        (100dvh - var(--game-viewport-top) - var(--game-viewport-gap) - var(--game-viewport-gap)) * 4 / 3
+        (100dvh - var(--game-viewport-top) - var(--game-viewport-gap) - var(--game-viewport-gap)) * var(--game-aspect-ratio)
     );
+}
+
+/* Width changes must also resize the height, including on tall desktop screens. */
+.main-content .game-window:not(:fullscreen):not(.fullscreen) {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: var(--game-aspect-ratio);
+}
+.main-content .game-window:fullscreen,
+.main-content .game-window.fullscreen {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    aspect-ratio: auto;
+}
+
+/* Replaced players must not impose an intrinsic minimum height on the frame. */
+.main-content .game-window > :is(embed, object, ruffle-embed, ruffle-object, iframe) {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Unity templates otherwise keep their original pixel size inside a smaller frame. */
+.main-content .game-window #unity-container {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: none;
+}
+.main-content .game-window #unity-canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
 }
 
 .main-content .game-area {
@@ -2916,7 +2955,7 @@ html .game-ad[hidden] { display: none !important; }
 
     .main-content .game-window {
         height: auto;
-        aspect-ratio: 4 / 3;
+        aspect-ratio: var(--game-aspect-ratio);
         flex-shrink: 1;
     }
 }
