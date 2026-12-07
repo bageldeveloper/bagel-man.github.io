@@ -11,14 +11,6 @@
   const aliases = { "1.5": "1.5.2", "1.8": "1.8.8", "1.12": "1.12.2" };
   const requested = new URLSearchParams(location.search).get("version");
   const find = id => versions.find(version => version.id === (aliases[id] || id));
-  // Keep legacy query-string links useful while giving every version a crawlable URL.
-  const requestedVersion = find(requested);
-  const seoVersion = requestedVersion && typeof getGameSeo === "function"
-    ? getGameSeo(gamersgaming.Minecraft).versions.find(version => version.id === requestedVersion.id)
-    : null;
-  if (requested && seoVersion?.slug) {
-    location.replace(`./${seoVersion.slug}/`);
-  }
   const initial = find(requested) || find(defaultVersion) || versions[0];
   picker.replaceChildren(...versions.map(version => {
     const option = document.createElement("option");

@@ -13,10 +13,11 @@
     {
       "version": "1.8.8",
       "file": "games/minecrap/game.html",
-      "source": "https://cdn.eaglercraft.net/objects/dl/1.8.8/eaglercraft1-8-62da5f39.zip",
-      "upstreamSha256": "8d7b926f5488baba6bc0a02e02266c2f6c766a343c2a3425c1689a071a6b943c",
-      "localSha256": "ae79f2916dc68b0768e9815e3b7231129f556769d2e74334ccd1e02594877cd1",
-      "bytes": 34880641
+      "checkedOn": "2026-12-07",
+      "source": "https://cdn.eaglercraft.net/objects/dl/1.8.8-wasm/eaglercraft1-8-wasm-db898c5e.zip",
+      "upstreamSha256": "db898c5ead5f00872123e57835f75d7cd14d08b80af1ba81f1bfe595bfc7a65b",
+      "localSha256": "0d3e46141ff23dbf737f92eca55422aa36b5721eaa37281e6981bf09a70a9d2f",
+      "bytes": 17175135
     },
     {
       "version": "26.2",

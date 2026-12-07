@@ -10,12 +10,12 @@ Keep the standard `.game-window`, `.game-controls`, and `.game-window-title` sel
 
 ## Builds
 
-Builds were obtained from the downloads published by [Eaglercraft](https://eaglercraft.com/downloads) on November 9, 2026. The current publisher uses 26.2 and 26.3 names for its modern ports, rather than 1.26. There are no invented entries for unavailable intermediate releases.
+Builds come from the downloads published by [Eaglercraft](https://eaglercraft.com/downloads). The publisher uses 26.2 and 26.3 for its modern ports.
 
 - 1.5.2: the publisher's `sp2.01` download, an archived client dated January 18, 2025. This is the current published 1.5.2 download, not an actively developed 2026 release. Its world folder remains `MAIN` to match the old page.
-- 1.8.8: the published JavaScript client dated October 17, 2026. It replaces the old RC-03 client at `games/minecrap/game.html`.
+- 1.8.8: the published WASM-GC client dated December 5, 2026, served from the existing `games/minecrap/game.html` path with the same world database.
 - 1.12.2: the existing `eaglercraft-1.12-game.html` reference page is preserved byte-for-byte. Its two game scripts are copied without modification into `clients/1.12.2.html`, which contains only the game container and runtime metadata. This preserves the engine, settings, server list, and storage location without placing a second website header and sidebar inside the player.
-- 26.2 and 26.3: the self-contained clients published through the current launcher on October 19, 2026.
+- 26.2 and 26.3: the self-contained WASM-GC clients published through the current launcher on October 19, 2026.
 
 `client-sources.json` records download URLs, original download-content hashes, and the hashes of the local files. Imported clients receive runtime-only indexing metadata and the site's analytics tag. Newer clients use separate world database names so they cannot overwrite the preserved 1.12 world's database. The 1.5 download's unrelated Google Drive document title is replaced with its game title.
 
