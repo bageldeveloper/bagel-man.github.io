@@ -2,6 +2,7 @@
 // ANNOUNCEMENTS https://forms.gle/betu3hYNygZBCuk9A
 // =============================================
 const ANNOUNCEMENTS = [
+  { id: 'ann-2026-12-09', date: 'December 9th, 2026', text: "hello twinalins. I've received some complaints about the Minecraft clients, so I optimized 1.8-1.26 (they should be about as fast as 1.12 now). Additionally, the server appeared to be blocked for some users at school, so now that should be fixed too. As always, the Minecraft server is wss://bagelcraft.net -Carter" },
   { id: 'ann-2026-11-09', date: 'November 9th 2026', text: 'Whats up gangalang! I updated minecraft so theres no 1.5 to 1.26. As always, the minecraft server is still up at wss://bagelcraft.net -Carter' },
   { id: 'ann-2026-10-07', date: 'October 7th 2026', text: 'Hello gamers! I realized that there isnt a place to fill out a complaint when the games are broken, so Im bringing back the google forms! If you run into a issue, you can file a Maintenance Request <a href="https://forms.gle/betu3hYNygZBCuk9A" style="color:#F7C06E;">here</a>! -Carter' },
   { id: 'ann-2026-09-29', date: 'September 29th 2026', text: 'Whats up gangalang! I was updating the site a lil bit when I found an absolute gem <a href="/oldindex.html" style="color:#F7C06E;">here</a> on the site.  -Carter' },
