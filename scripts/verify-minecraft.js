@@ -41,8 +41,8 @@ const gameScripts = html => [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/scrip
 const [engine, bootstrap] = gameScripts(onlyGame);
 assert.equal(engine, gameScripts(originalPage)[0], "Keep the original 1.12 engine");
 for (const [origin, search, address, joinServer] of [
-  ["https://bagelcomics.com", "", "wss://bagelcomics.com/minecraft", undefined],
-  ["https://bagelcomics.com", "?server=wss%3A%2F%2Fexample.com", "wss://bagelcomics.com/minecraft", undefined],
+  ["https://bagelcomics.com", "", "wss://bagelcraft.net", undefined],
+  ["https://bagelcomics.com", "?server=wss%3A%2F%2Fexample.com", "wss://bagelcraft.net", undefined],
   ["http://localhost:8080", "?server=wss%3A%2F%2Fexample.com", "wss://bagelcraft.net", "wss://example.com"]
 ]) {
   const window = { location: { origin, search }, URLSearchParams, addEventListener: (_, load) => load() };
