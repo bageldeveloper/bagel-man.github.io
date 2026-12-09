@@ -1,0 +1,98 @@
+[     521ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cdn.scaledrone.com/scaledrone.min.js:242
+[     637ms] [WARNING] Allow attribute will take precedence over 'allowfullscreen'. @ https://bagelcomics.com/games/minecraft/minecraft.js?v=20261207:43
+[    2358ms] [LOG] LoaderBootstrap: [INFO] Downloading EPW file "<data: 22360397 chars>"... @ https://bagelcomics.com/games/minecraft/clients/1.12.2.html:11
+[    2713ms] [LOG] LoaderBootstrap: [INFO] Loaded splash img: blob:https://bagelcomics.com/77aaf35f-005f-4402-89e9-b01314efc8dd @ https://bagelcomics.com/games/minecraft/clients/1.12.2.html:11
+[    2734ms] [LOG] LoaderBootstrap: [INFO] Loaded loader.js: blob:https://bagelcomics.com/77aaf35f-005f-4402-89e9-b01314efc8dd @ https://bagelcomics.com/games/minecraft/clients/1.12.2.html:11
+[    2735ms] [LOG] LoaderBootstrap: [INFO] Loaded loader.wasm: blob:https://bagelcomics.com/2411fd30-590e-4393-bbea-a7ee227a0b95 @ https://bagelcomics.com/games/minecraft/clients/1.12.2.html:11
+[    2735ms] [LOG] LoaderBootstrap: [INFO] Appending loader.js to document... @ https://bagelcomics.com/games/minecraft/clients/1.12.2.html:11
+[    2740ms] [LOG] LoaderMain: [INFO] Executing loader WASM binary... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    2740ms] [LOG] LoaderMain: [INFO] (Loading a 16770268 byte EPW file) @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    2740ms] [LOG] LoaderMain: [INFO] Checking primary CRC32 checksum... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    2773ms] [LOG] LoaderMain: [INFO] Copying non-compressed segments... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    2773ms] [LOG] LoaderMain: [INFO] Decompressing eagruntime.js... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    2777ms] [LOG] LoaderMain: [INFO] Decompressing classes.wasm... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    2903ms] [LOG] LoaderMain: [INFO] Decompressing classes.wasm.teadbg... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    2938ms] [LOG] LoaderMain: [INFO] Decompressing deobfuscator... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    2940ms] [LOG] LoaderMain: [INFO] Decompressing assets EPK "assets.epk"... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    3614ms] [LOG] LoaderMain: [INFO] Decompressing assets EPK "lang"... @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    3617ms] [LOG] LoaderMain: [INFO] Loader WASM binary executed successfully! @ blob:https://bagelcomics.com/c1f9278e-f540-4f5b-9049-0667fce7f639:12
+[    3654ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] Initializing EagRuntime JS context... @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3691ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:56
+[    3706ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] Initializing audio context @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3748ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] Creating main canvas @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3750ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] Note: Detected game is embedded in body, some screens may be resized to window.visualViewport instead for a better mobile experience @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3751ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] Creating WebGL context @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3759ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] OpenGL Version: WebGL 2.0 (OpenGL ES 3.0 Chromium) @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3759ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] OpenGL Renderer: ANGLE (Intel, Intel(R) Arc(TM) B570 Graphics (0x0000E20C) Direct3D11 vs_5_0 ps_5_0, D3D11) @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3759ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] Unlocked the following OpenGL ES extensions: @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3759ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO]  - EXT_color_buffer_float @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3759ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO]  - EXT_texture_filter_anisotropic @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3759ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO]  - OES_texture_float_linear @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3759ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO]  - WEBGL_debug_renderer_info @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3780ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] EagRuntime JS context initialization complete @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3780ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] Loading EaglercraftX WASM GC binary... @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3917ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] WebAssembly direct memory resized to 33 MiB @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3918ms] [LOG] EagRuntimeJS: [12:43:17 PM][main/INFO] Calling entry point with args: [] @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:1
+[    3946ms] [LOG] ClientMain: [INFO] eaglercraftx wasm gc is starting... @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    3947ms] [LOG] ClientMain: [INFO] configuration was successful @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    3947ms] [LOG] ClientMain: [INFO] initializing eaglercraftx runtime @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    3948ms] [LOG] [12:43:17+841][main/INFO][EagRuntime]: Version: EagRuntimeX 1.0 @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    3949ms] [LOG] [12:43:17+843][main/INFO][RuntimeWASMGC]: MemoryStack base: 0x00080114, limit: 0x00280114 @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    3950ms] [LOG] [12:43:17+843][main/INFO][RuntimeWASMGC]: Loading keyboard layout data @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    3952ms] [LOG] [12:43:17+845][main/INFO][PlatformAssets]: Reading 2 EPK files @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    3952ms] [LOG] [12:43:17+845][main/INFO][PlatformAssets]: Reading: "assets.epk" @ / @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4036ms] [LOG] [12:43:17+930][main/INFO][PlatformAssets]: Reading: "lang" @ /assets/minecraft/lang @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4037ms] [LOG] [12:43:17+931][main/INFO][PlatformAssets]: Loaded 5791 assets from EPK(s) @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4078ms] [LOG] [12:43:17+972][main/INFO][RuntimeWASMGC]: Initializing filesystem... @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4131ms] [LOG] [12:43:18+025][main/INFO][RuntimeWASMGC]: Initializing sound engine... @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4136ms] [LOG] [12:43:18+030][main/INFO][EaglercraftGPU]: 16-bit HDR render target support: true @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4137ms] [LOG] [12:43:18+030][main/INFO][EaglercraftGPU]: 16-bit HDR linear filter support: true @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4137ms] [LOG] [12:43:18+030][main/INFO][EaglercraftGPU]: 32-bit HDR render target support: true @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4137ms] [LOG] [12:43:18+030][main/INFO][EaglercraftGPU]: 32-bit HDR linear filter support: true @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4155ms] [LOG] ClientMain: [INFO] launching eaglercraftx main thread @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4196ms] [LOG] [12:43:18+090][main/INFO][Minecraft]: Setting user: ViggYeeish8020 @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4853ms] [LOG] [12:43:18+746][main/INFO][Minecraft]: EagRuntime Version: EagRuntimeX 1.0 @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4856ms] [LOG] [12:43:18+749][main/INFO][Minecraft]: Reloading ResourceManager: Default @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4903ms] [LOG] [12:43:18+796][main/WARN][Minecraft]: PriceRange(-5, -7) invalid, -7 smaller than -5 @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4903ms] [LOG] [12:43:18+796][main/WARN][Minecraft]: PriceRange(-6, -10) invalid, -10 smaller than -6 @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4958ms] [LOG] [12:43:18+852][main/INFO][Minecraft]: Loaded 488 advancements @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4993ms] [LOG] [12:43:18+887][main/WARN][Minecraft]: File minecraft:sounds/music/game/nether/nether1.ogg does not exist, cannot add it to event minecraft:music.nether @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4994ms] [LOG] [12:43:18+887][main/WARN][Minecraft]: File minecraft:sounds/music/game/nether/nether2.ogg does not exist, cannot add it to event minecraft:music.nether @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4994ms] [LOG] [12:43:18+887][main/WARN][Minecraft]: File minecraft:sounds/music/game/nether/nether3.ogg does not exist, cannot add it to event minecraft:music.nether @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4994ms] [LOG] [12:43:18+888][main/WARN][Minecraft]: File minecraft:sounds/music/game/nether/nether4.ogg does not exist, cannot add it to event minecraft:music.nether @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4995ms] [LOG] [12:43:18+889][main/WARN][Minecraft]: File minecraft:sounds/records/cat.ogg does not exist, cannot add it to event minecraft:record.cat @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4996ms] [LOG] [12:43:18+889][main/WARN][Minecraft]: File minecraft:sounds/records/11.ogg does not exist, cannot add it to event minecraft:record.11 @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4996ms] [LOG] [12:43:18+889][main/WARN][Minecraft]: File minecraft:sounds/records/13.ogg does not exist, cannot add it to event minecraft:record.13 @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4996ms] [LOG] [12:43:18+890][main/WARN][Minecraft]: File minecraft:sounds/records/wait.ogg does not exist, cannot add it to event minecraft:record.wait @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4997ms] [LOG] [12:43:18+890][main/WARN][Minecraft]: File minecraft:sounds/records/mellohi.ogg does not exist, cannot add it to event minecraft:record.mellohi @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4998ms] [LOG] [12:43:18+891][main/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative1.ogg does not exist, cannot add it to event minecraft:music.creative @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4998ms] [LOG] [12:43:18+891][main/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative2.ogg does not exist, cannot add it to event minecraft:music.creative @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4998ms] [LOG] [12:43:18+892][main/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative3.ogg does not exist, cannot add it to event minecraft:music.creative @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4998ms] [LOG] [12:43:18+892][main/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative4.ogg does not exist, cannot add it to event minecraft:music.creative @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4999ms] [LOG] [12:43:18+892][main/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative5.ogg does not exist, cannot add it to event minecraft:music.creative @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4999ms] [LOG] [12:43:18+892][main/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative6.ogg does not exist, cannot add it to event minecraft:music.creative @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4999ms] [LOG] [12:43:18+893][main/WARN][Minecraft]: File minecraft:sounds/records/mall.ogg does not exist, cannot add it to event minecraft:record.mall @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    4999ms] [LOG] [12:43:18+893][main/WARN][Minecraft]: File minecraft:sounds/music/game/end/end.ogg does not exist, cannot add it to event minecraft:music.end @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5000ms] [LOG] [12:43:18+893][main/WARN][Minecraft]: File minecraft:sounds/records/blocks.ogg does not exist, cannot add it to event minecraft:record.blocks @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5000ms] [LOG] [12:43:18+894][main/WARN][Minecraft]: File minecraft:sounds/records/stal.ogg does not exist, cannot add it to event minecraft:record.stal @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5001ms] [LOG] [12:43:18+894][main/WARN][Minecraft]: File minecraft:sounds/music/game/end/credits.ogg does not exist, cannot add it to event minecraft:music.credits @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5001ms] [LOG] [12:43:18+895][main/WARN][Minecraft]: File minecraft:sounds/records/ward.ogg does not exist, cannot add it to event minecraft:record.ward @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5002ms] [LOG] [12:43:18+895][main/WARN][Minecraft]: File minecraft:sounds/music/game/end/boss.ogg does not exist, cannot add it to event minecraft:music.dragon @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5002ms] [LOG] [12:43:18+895][main/WARN][Minecraft]: File minecraft:sounds/records/chirp.ogg does not exist, cannot add it to event minecraft:record.chirp @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5002ms] [LOG] [12:43:18+896][main/WARN][Minecraft]: File minecraft:sounds/music/game/calm1.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5002ms] [LOG] [12:43:18+896][main/WARN][Minecraft]: File minecraft:sounds/music/game/calm2.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5002ms] [LOG] [12:43:18+896][main/WARN][Minecraft]: File minecraft:sounds/music/game/calm3.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5003ms] [LOG] [12:43:18+896][main/WARN][Minecraft]: File minecraft:sounds/music/game/hal1.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5003ms] [LOG] [12:43:18+896][main/WARN][Minecraft]: File minecraft:sounds/music/game/hal2.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5003ms] [LOG] [12:43:18+897][main/WARN][Minecraft]: File minecraft:sounds/music/game/hal3.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5003ms] [LOG] [12:43:18+897][main/WARN][Minecraft]: File minecraft:sounds/music/game/hal4.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5003ms] [LOG] [12:43:18+897][main/WARN][Minecraft]: File minecraft:sounds/music/game/nuance1.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5004ms] [LOG] [12:43:18+897][main/WARN][Minecraft]: File minecraft:sounds/music/game/nuance2.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5004ms] [LOG] [12:43:18+897][main/WARN][Minecraft]: File minecraft:sounds/music/game/piano1.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5004ms] [LOG] [12:43:18+898][main/WARN][Minecraft]: File minecraft:sounds/music/game/piano2.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5004ms] [LOG] [12:43:18+898][main/WARN][Minecraft]: File minecraft:sounds/music/game/piano3.ogg does not exist, cannot add it to event minecraft:music.game @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5005ms] [LOG] [12:43:18+898][main/WARN][Minecraft]: File minecraft:sounds/records/strad.ogg does not exist, cannot add it to event minecraft:record.strad @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5007ms] [LOG] [12:43:18+901][main/WARN][Minecraft]: File minecraft:sounds/music/menu/menu2.ogg does not exist, cannot add it to event minecraft:music.menu @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5007ms] [LOG] [12:43:18+901][main/WARN][Minecraft]: File minecraft:sounds/music/menu/menu3.ogg does not exist, cannot add it to event minecraft:music.menu @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5008ms] [LOG] [12:43:18+901][main/WARN][Minecraft]: File minecraft:sounds/music/menu/menu4.ogg does not exist, cannot add it to event minecraft:music.menu @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185
+[    5009ms] [LOG] [12:43:18+902][main/WARN][Minecraft]: File minecraft:sounds/records/far.ogg does not exist, cannot add it to event minecraft:record.far @ blob:https://bagelcomics.com/36e872f1-6f2d-4709-a1f6-c08ed3c0a3f5:185

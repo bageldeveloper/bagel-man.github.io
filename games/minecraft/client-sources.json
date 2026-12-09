@@ -39,10 +39,10 @@
       "version": "1.12.2",
       "file": "games/minecraft/clients/1.12.2.html",
       "preserved": true,
-      "normalizedLocalSha256": "7f5590b0a8358713479b6d052691dc5c8574d14449c0049c5ae88015a5a0a920",
+      "normalizedLocalSha256": "686820584903f0e0c81d437863b476f8dc8213afeba307e49d60827503031116",
       "derivedFrom": "eaglercraft-1.12-game.html",
       "originalNormalizedSha256": "21ae0ef125abd241da6da8418cea2be098c416ebbe4835ea8111598f22d277c4",
-      "normalizedBytes": 22370508
+      "normalizedBytes": 22370456
     }
   ]
 }
