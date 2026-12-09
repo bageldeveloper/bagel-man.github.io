@@ -14,14 +14,20 @@ Builds come from the downloads published by [Eaglercraft](https://eaglercraft.co
 
 - 1.5.2: the publisher's `sp2.01` download, an archived client dated January 18, 2025. This is the current published 1.5.2 download, not an actively developed 2026 release. Its world folder remains `MAIN` to match the old page.
 - 1.8.8: the published WASM-GC client dated December 5, 2026, served from the existing `games/minecrap/game.html` path with the same world database.
-- 1.12.2: the existing `eaglercraft-1.12-game.html` reference page is preserved byte-for-byte. Its two game scripts are copied without modification into `clients/1.12.2.html`, which contains only the game container and runtime metadata. This preserves the engine, settings, server list, and storage location without placing a second website header and sidebar inside the player.
+- 1.12.2: `clients/1.12.2.html` uses the engine and `worlds` database from `eaglercraft-1.12-game.html`. On `https://bagelcomics.com`, choose BagelCraft from Multiplayer to connect through `wss://bagelcomics.com/minecraft`. Other origins retain the original server settings for local and offline copies.
 - 26.2 and 26.3: the self-contained WASM-GC clients published through the current launcher on October 19, 2026.
 
 `client-sources.json` records download URLs, original download-content hashes, and the hashes of the local files. Imported clients receive runtime-only indexing metadata and the site's analytics tag. Newer clients use separate world database names so they cannot overwrite the preserved 1.12 world's database. The 1.5 download's unrelated Google Drive document title is replaced with its game title.
 
-The three former game URLs redirect to the new page with the corresponding version selected. The original 1.5 directory and other assets remain available. The sitemap contains the consolidated page.
+The three former game URLs redirect to the new page with the corresponding version selected. The original 1.5 directory and other assets remain available. The sitemap lists the version landing pages.
 
 The offline bundle retains 1.5.2 and 1.12.2 in its version selector, matching its previous focus while keeping the large modern clients out of the size-limited bundle.
+
+## BagelCraft relay
+
+The Cloudflare Worker in `workers/minecraft-relay.mjs` handles the WebSocket upgrade at `https://bagelcomics.com/minecraft` and forwards it to `https://bagelcraft.net/`. GitHub Pages continues to serve the game and the rest of the site.
+
+With `bagelcomics.com` active and proxied in Cloudflare, deploy from the repository root with `npx wrangler deploy --config workers/wrangler.minecraft.jsonc`. Before publishing the client change, verify the production route returns HTTP 426 for a plain GET and accepts an actual WebSocket upgrade. Then launch Minecraft 1.12.2 from the site and confirm that selecting BagelCraft in Multiplayer connects.
 
 ## Checks
 

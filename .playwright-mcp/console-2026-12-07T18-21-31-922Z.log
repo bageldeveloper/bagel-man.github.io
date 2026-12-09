@@ -1,0 +1,4 @@
+[  747849ms] [ERROR] WebSocket connection to 'wss://api.scaledrone.com/v3/websocket' failed: Error in connection establishment: net::ERR_NETWORK_IO_SUSPENDED @ https://cdn.scaledrone.com/scaledrone.min.js:283
+[ 7826719ms] [WARNING] [shell] recovered visible main-thread stall: 7080591 ms @ http://localhost:5000/games/minecraft/clients/26.3.html:849
+[ 7826744ms] [ERROR] WebSocket connection to 'wss://api.scaledrone.com/v3/websocket' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://cdn.scaledrone.com/scaledrone.min.js:283
+[ 7827813ms] [ERROR] WebSocket connection to 'wss://api.scaledrone.com/v3/websocket' failed: Error in connection establishment: net::ERR_NAME_NOT_RESOLVED @ https://cdn.scaledrone.com/scaledrone.min.js:283

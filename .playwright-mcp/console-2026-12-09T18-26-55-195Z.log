@@ -1,0 +1,45 @@
+[     188ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cdn.scaledrone.com/scaledrone.min.js:242
+[     323ms] [WARNING] Allow attribute will take precedence over 'allowfullscreen'. @ http://localhost:5001/games/minecraft/minecraft.js?v=20261207:43
+[     810ms] [LOG] LoaderBootstrap: [INFO] Downloading EPW file "<data: 22360397 chars>"... @ http://localhost:5001/games/minecraft/clients/1.12.2.html:11
+[    1167ms] [LOG] LoaderBootstrap: [INFO] Loaded splash img: blob:http://localhost:5001/616bec67-f134-41ae-9016-385f8fb4ddaa @ http://localhost:5001/games/minecraft/clients/1.12.2.html:11
+[    1188ms] [LOG] LoaderBootstrap: [INFO] Loaded loader.js: blob:http://localhost:5001/616bec67-f134-41ae-9016-385f8fb4ddaa @ http://localhost:5001/games/minecraft/clients/1.12.2.html:11
+[    1189ms] [LOG] LoaderBootstrap: [INFO] Loaded loader.wasm: blob:http://localhost:5001/59445596-62ea-41dd-9378-3c64b8ae0115 @ http://localhost:5001/games/minecraft/clients/1.12.2.html:11
+[    1189ms] [LOG] LoaderBootstrap: [INFO] Appending loader.js to document... @ http://localhost:5001/games/minecraft/clients/1.12.2.html:11
+[    1193ms] [LOG] LoaderMain: [INFO] Executing loader WASM binary... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    1193ms] [LOG] LoaderMain: [INFO] (Loading a 16770268 byte EPW file) @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    1194ms] [LOG] LoaderMain: [INFO] Checking primary CRC32 checksum... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    1227ms] [LOG] LoaderMain: [INFO] Copying non-compressed segments... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    1227ms] [LOG] LoaderMain: [INFO] Decompressing eagruntime.js... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    1231ms] [LOG] LoaderMain: [INFO] Decompressing classes.wasm... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    1339ms] [LOG] LoaderMain: [INFO] Decompressing classes.wasm.teadbg... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    1370ms] [LOG] LoaderMain: [INFO] Decompressing deobfuscator... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    1371ms] [LOG] LoaderMain: [INFO] Decompressing assets EPK "assets.epk"... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    2020ms] [LOG] LoaderMain: [INFO] Decompressing assets EPK "lang"... @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    2023ms] [LOG] LoaderMain: [INFO] Loader WASM binary executed successfully! @ blob:http://localhost:5001/7bd5f939-0109-4a93-9fba-8b693070cf82:12
+[    2066ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] Initializing EagRuntime JS context... @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2101ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:56
+[    2116ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] Initializing audio context @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2162ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] Creating main canvas @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2163ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] Note: Detected game is embedded in body, some screens may be resized to window.visualViewport instead for a better mobile experience @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2164ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] Creating WebGL context @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2172ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] OpenGL Version: WebGL 2.0 (OpenGL ES 3.0 Chromium) @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2173ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] OpenGL Renderer: ANGLE (Intel, Intel(R) Arc(TM) B570 Graphics (0x0000E20C) Direct3D11 vs_5_0 ps_5_0, D3D11) @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2173ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] Unlocked the following OpenGL ES extensions: @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2173ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO]  - EXT_color_buffer_float @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2173ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO]  - EXT_texture_filter_anisotropic @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2173ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO]  - OES_texture_float_linear @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2173ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO]  - WEBGL_debug_renderer_info @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2193ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] EagRuntime JS context initialization complete @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2193ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] Loading EaglercraftX WASM GC binary... @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2350ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] WebAssembly direct memory resized to 33 MiB @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2350ms] [LOG] EagRuntimeJS: [11:26:57 AM][main/INFO] Calling entry point with args: [] @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:1
+[    2387ms] [LOG] ClientMain: [INFO] eaglercraftx wasm gc is starting... @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2391ms] [LOG] ClientMain: [INFO] configuration was successful @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2391ms] [LOG] ClientMain: [INFO] initializing eaglercraftx runtime @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2392ms] [LOG] [11:26:57+586][main/INFO][EagRuntime]: Version: EagRuntimeX 1.0 @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2394ms] [LOG] [11:26:57+588][main/INFO][RuntimeWASMGC]: MemoryStack base: 0x00080114, limit: 0x00280114 @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2395ms] [LOG] [11:26:57+589][main/INFO][RuntimeWASMGC]: Loading keyboard layout data @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2397ms] [LOG] [11:26:57+592][main/INFO][PlatformAssets]: Reading 2 EPK files @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2398ms] [LOG] [11:26:57+592][main/INFO][PlatformAssets]: Reading: "assets.epk" @ / @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2487ms] [LOG] [11:26:57+682][main/INFO][PlatformAssets]: Reading: "lang" @ /assets/minecraft/lang @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185
+[    2488ms] [LOG] [11:26:57+683][main/INFO][PlatformAssets]: Loaded 5791 assets from EPK(s) @ blob:http://localhost:5001/55afdb69-b1e4-4844-a20c-29d4674d62da:185

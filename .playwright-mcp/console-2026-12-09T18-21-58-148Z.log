@@ -1,0 +1,22 @@
+[      55ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5000/favicon.ico:1
+[     590ms] [LOG] LoaderBootstrap: [INFO] Downloading EPW file "<data: 22360397 chars>"... @ http://localhost:5000/play:11
+[     925ms] [LOG] LoaderBootstrap: [INFO] Loaded splash img: blob:http://localhost:5000/2818fc31-5806-44de-bf30-e0022077317d @ http://localhost:5000/play:11
+[     946ms] [LOG] LoaderBootstrap: [INFO] Loaded loader.js: blob:http://localhost:5000/2818fc31-5806-44de-bf30-e0022077317d @ http://localhost:5000/play:11
+[     947ms] [LOG] LoaderBootstrap: [INFO] Loaded loader.wasm: blob:http://localhost:5000/2306f9b3-14d9-446c-a213-a0f0e819f9fc @ http://localhost:5000/play:11
+[     947ms] [LOG] LoaderBootstrap: [INFO] Appending loader.js to document... @ http://localhost:5000/play:11
+[     950ms] [LOG] LoaderMain: [INFO] Executing loader WASM binary... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[     951ms] [LOG] LoaderMain: [INFO] (Loading a 16770268 byte EPW file) @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[     951ms] [LOG] LoaderMain: [INFO] Checking primary CRC32 checksum... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[     984ms] [LOG] LoaderMain: [INFO] Copying non-compressed segments... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[     984ms] [LOG] LoaderMain: [INFO] Decompressing eagruntime.js... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[     988ms] [LOG] LoaderMain: [INFO] Decompressing classes.wasm... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[    1096ms] [LOG] LoaderMain: [INFO] Decompressing classes.wasm.teadbg... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[    1127ms] [LOG] LoaderMain: [INFO] Decompressing deobfuscator... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[    1128ms] [LOG] LoaderMain: [INFO] Decompressing assets EPK "assets.epk"... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[    1712ms] [LOG] LoaderMain: [INFO] Decompressing assets EPK "lang"... @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[    1715ms] [LOG] LoaderMain: [INFO] Loader WASM binary executed successfully! @ blob:http://localhost:5000/4e85f36b-6427-4c47-b734-02ecfb547601:12
+[    1748ms] [LOG] EagRuntimeJS: [11:21:59 AM][main/INFO] Initializing EagRuntime JS context... @ blob:http://localhost:5000/478d42cd-2e8e-4e36-8732-6ffdd56a1eeb:1
+[    1774ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ blob:http://localhost:5000/478d42cd-2e8e-4e36-8732-6ffdd56a1eeb:56
+[    1789ms] [LOG] EagRuntimeJS: [11:21:59 AM][main/INFO] Initializing audio context @ blob:http://localhost:5000/478d42cd-2e8e-4e36-8732-6ffdd56a1eeb:1
+[    1824ms] [LOG] EagRuntimeJS: [11:21:59 AM][main/INFO] Creating main canvas @ blob:http://localhost:5000/478d42cd-2e8e-4e36-8732-6ffdd56a1eeb:1
+[    1825ms] [LOG] EagRuntimeJS: [11:21:59 AM][main/INFO] Note: Detected game is embedded in body, some screens may be resized to window.visualViewport instead for a better mobile experience @ blob:http://localhost:5000/478d42cd-2e8e-4e36-8732-6ffdd56a1eeb:1

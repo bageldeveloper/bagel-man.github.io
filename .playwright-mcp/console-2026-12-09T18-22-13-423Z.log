@@ -1,0 +1,14 @@
+[     384ms] [LOG] LoaderBootstrap: [INFO] Downloading EPW file "<data: 22360397 chars>"... @ http://localhost:5000/play:11
+[     717ms] [LOG] LoaderBootstrap: [INFO] Loaded splash img: blob:http://localhost:5000/b8f7ec16-479f-49e5-b4df-18d13dcb8277 @ http://localhost:5000/play:11
+[     740ms] [LOG] LoaderBootstrap: [INFO] Loaded loader.js: blob:http://localhost:5000/b8f7ec16-479f-49e5-b4df-18d13dcb8277 @ http://localhost:5000/play:11
+[     740ms] [LOG] LoaderBootstrap: [INFO] Loaded loader.wasm: blob:http://localhost:5000/d324e2e6-7b1c-4a67-a410-08e166817ec5 @ http://localhost:5000/play:11
+[     740ms] [LOG] LoaderBootstrap: [INFO] Appending loader.js to document... @ http://localhost:5000/play:11
+[     744ms] [LOG] LoaderMain: [INFO] Executing loader WASM binary... @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12
+[     744ms] [LOG] LoaderMain: [INFO] (Loading a 16770268 byte EPW file) @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12
+[     744ms] [LOG] LoaderMain: [INFO] Checking primary CRC32 checksum... @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12
+[     777ms] [LOG] LoaderMain: [INFO] Copying non-compressed segments... @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12
+[     778ms] [LOG] LoaderMain: [INFO] Decompressing eagruntime.js... @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12
+[     781ms] [LOG] LoaderMain: [INFO] Decompressing classes.wasm... @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12
+[     886ms] [LOG] LoaderMain: [INFO] Decompressing classes.wasm.teadbg... @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12
+[     915ms] [LOG] LoaderMain: [INFO] Decompressing deobfuscator... @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12
+[     916ms] [LOG] LoaderMain: [INFO] Decompressing assets EPK "assets.epk"... @ blob:http://localhost:5000/77135d8e-04dc-4894-8cdc-375bbcf19937:12

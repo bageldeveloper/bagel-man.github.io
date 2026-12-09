@@ -852,7 +852,7 @@ const gamersgaming = {
             },
             {
                 "heading": "Join the Bagelcraft multiplayer server",
-                "body": "Minecraft 1.12.2 players can use the Multiplayer menu to connect to the Bagelcraft server at wss://bagelcraft.net."
+                "body": "Minecraft 1.12.2 players can use the Multiplayer menu to connect to the Bagelcraft server at wss://bagelcomics.com/minecraft."
             }
         ],
         "faq": [
@@ -866,7 +866,7 @@ const gamersgaming = {
             },
             {
                 "question": "How do I join Bagelcraft?",
-                "answer": "Open Minecraft 1.12.2, choose Multiplayer, and enter wss://bagelcraft.net as the server address."
+                "answer": "Open Minecraft 1.12.2, choose Multiplayer, and enter wss://bagelcomics.com/minecraft as the server address."
             },
             {
                 "question": "What are the Minecraft controls?",
@@ -880,7 +880,7 @@ const gamersgaming = {
         "versions": [
             { "id": "1.5.2", "label": "Minecraft 1.5.2", "slug": "1-5-2", "client": "clients/1.5.2.html", "seoTitle": "Minecraft 1.5.2 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 1.5.2 online free through Eaglercraft. Build, explore, and survive in a classic browser-based Minecraft version.", "paragraph": "Play Minecraft 1.5.2 through Eaglercraft in your browser. This classic version keeps its own saved worlds, so select it when you want to return to its earlier Minecraft experience." },
             { "id": "1.8.8", "label": "Minecraft 1.8.8", "slug": "1-8-8", "client": "../minecrap/game.html", "seoTitle": "Minecraft 1.8.8 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 1.8.8 online free through Eaglercraft. Open the browser game, build a world, and explore without a separate install.", "paragraph": "Play Minecraft 1.8.8 through Eaglercraft in your browser. Its worlds are stored separately from the other versions on this page, so choose it for its own Minecraft experience." },
-            { "id": "1.12.2", "label": "Minecraft 1.12.2", "slug": "1-12-2", "client": "clients/1.12.2.html", "seoTitle": "Minecraft 1.12.2 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 1.12.2 online free through Eaglercraft. Build and explore in your browser or join Bagelcraft at wss://bagelcraft.net.", "paragraph": "Play Minecraft 1.12.2 through Eaglercraft in your browser. Build, explore, and survive in a version that can also connect to the Bagelcraft multiplayer server at wss://bagelcraft.net." },
+            { "id": "1.12.2", "label": "Minecraft 1.12.2", "slug": "1-12-2", "client": "clients/1.12.2.html", "seoTitle": "Minecraft 1.12.2 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 1.12.2 online free through Eaglercraft. Build and explore in your browser or join Bagelcraft at wss://bagelcomics.com/minecraft.", "paragraph": "Play Minecraft 1.12.2 through Eaglercraft in your browser. Build, explore, and survive in a version that can also connect to the Bagelcraft multiplayer server at wss://bagelcomics.com/minecraft." },
             { "id": "26.2", "label": "Minecraft 26.2", "slug": "26-2", "client": "clients/26.2.html", "seoTitle": "Minecraft 26.2 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 26.2 online free through Eaglercraft. Launch this browser-based version to build, explore, and save separate worlds.", "paragraph": "Play Minecraft 26.2 through Eaglercraft in your browser. Its saved worlds remain separate from the other choices, letting you explore this version independently." },
             { "id": "26.3", "label": "Minecraft 26.3", "slug": "26-3", "client": "clients/26.3.html", "seoTitle": "Minecraft 26.3 Online Free | Bagel Comics", "metaDescription": "Play Minecraft 26.3 online free through Eaglercraft. Open this browser version to build, explore, and survive without an install.", "paragraph": "Play Minecraft 26.3 through Eaglercraft in your browser. Choose it to build and explore in this version while keeping its saved worlds separate from the others." }
         ],
