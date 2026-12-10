@@ -10,6 +10,7 @@ const { renderPage } = require("../update-seo.js");
 const root = path.resolve(__dirname, "..");
 const launcher = "games/minecraft/index.html";
 const expected = ["1.5.2", "1.8.8", "1.12.2", "26.2", "26.3"];
+const defaultServer = "wss://bagelcraft.net";
 const sha = bytes => crypto.createHash("sha256").update(bytes).digest("hex");
 const normalize = html => html.replaceAll("\r\n", "\n");
 
@@ -29,6 +30,17 @@ for (const version of config.versions) {
   assert.ok(bytes.subarray(0, 16000).includes(Buffer.from('content="noindex, nofollow"')), `${version.id}: runtime should not be indexed`);
   if (version.id === "1.5.2") assert.ok(bytes.includes(Buffer.from('worldsFolder: "MAIN"')), "Keep the original 1.5 world folder");
   else if (version.id !== "1.12.2") assert.ok(bytes.includes(Buffer.from(`worldsDB: "bagel-minecraft-${version.id.replaceAll(".", "-")}"`)), `${version.id}: isolate world storage from 1.12`);
+  if (version.id !== "1.12.2") {
+    const legacy = version.id === "1.5.2";
+    const options = bytes.indexOf(legacy ? "window.eaglercraftOpts = {" : "window.eaglercraftXOpts = {");
+    assert.ok(options >= 0, `${version.id}: missing launch options`);
+    const optionsEnd = bytes.indexOf("</script>", options);
+    const launchScript = bytes.toString("utf8", options, optionsEnd);
+    const lists = [...launchScript.matchAll(/^\s*servers:\s*(\[[^\]]*\])/gm)];
+    assert.equal(lists.length, 1, `${version.id}: expected one default server list`);
+    const addresses = vm.runInNewContext(`(${lists[0][1]}).map(server => server.${legacy ? "serverAddress" : "addr"})`);
+    assert.deepEqual(Array.from(addresses), [defaultServer], `${version.id}: BagelCraft should be the only default server`);
+  }
 }
 const original = sources.builds.find(build => build.version === "1.12.2");
 assert.equal(original.preserved, true);
@@ -40,15 +52,15 @@ const gameScripts = html => [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/scrip
   .map(match => match[1]).filter(script => script.includes("LoaderBootstrap") || script.includes("window.eaglercraftXOpts ="));
 const [engine, bootstrap] = gameScripts(onlyGame);
 assert.equal(engine, gameScripts(originalPage)[0], "Keep the original 1.12 engine");
-for (const [origin, search, address, joinServer] of [
-  ["https://bagelcomics.com", "", "wss://bagelcraft.net", undefined],
-  ["https://bagelcomics.com", "?server=wss%3A%2F%2Fexample.com", "wss://bagelcraft.net", undefined],
-  ["http://localhost:8080", "?server=wss%3A%2F%2Fexample.com", "wss://bagelcraft.net", "wss://example.com"]
+for (const [origin, search, joinServer] of [
+  ["https://bagelcomics.com", "", undefined],
+  ["https://bagelcomics.com", "?server=wss%3A%2F%2Fexample.com", undefined],
+  ["http://localhost:8080", "?server=wss%3A%2F%2Fexample.com", "wss://example.com"]
 ]) {
   const window = { location: { origin, search }, URLSearchParams, addEventListener: (_, load) => load() };
   vm.runInNewContext(bootstrap, { window, main() {} });
   assert.equal(window.eaglercraftXOpts.worldsDB, "worlds");
-  assert.equal(window.eaglercraftXOpts.servers[0].addr, address);
+  assert.deepEqual(Array.from(window.eaglercraftXOpts.servers, server => server.addr), [defaultServer]);
   assert.equal(window.eaglercraftXOpts.joinServer, joinServer);
 }
 const clientBody = onlyGame.slice(onlyGame.indexOf("<body>"));

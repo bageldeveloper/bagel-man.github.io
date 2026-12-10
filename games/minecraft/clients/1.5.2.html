@@ -111,6 +111,7 @@ window.addEventListener("load", function() {
 		document.getElementById("locally").remove();
 		const relayId = Math.floor(Math.random() * 3);
 		window.eaglercraftOpts = {
+			servers: [{ serverAddress: "wss://bagelcraft.net", serverName: "BagelCraft" }],
 			container: "game_frame", assetsURI: getAssetsURI(),
 			serverWorkerURI: createWorkerURI("sp_worker"),
 			worldsFolder: "MAIN", mainMenu: { splashes: [

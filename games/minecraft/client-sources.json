@@ -7,8 +7,8 @@
       "file": "games/minecraft/clients/1.5.2.html",
       "source": "https://cdn.eaglercraft.net/objects/dl/1.5.2/Eaglercraft_1.5.2-sp2.01_Offline.zip",
       "upstreamSha256": "b97fb5f541332c28c27766c6c0d6525ddefe215033d3d4fde20fb9686a9970d7",
-      "localSha256": "985025937a1a196b2fc0bb4b9ed2432628097d5025bf01314a8152927be4d3bb",
-      "bytes": 23536379
+      "localSha256": "c146f182e162434a2af899a6bfa3c9921a0f25b3660f1a4f7bd80c5c2fc33826",
+      "bytes": 23536463
     },
     {
       "version": "1.8.8",
@@ -16,24 +16,24 @@
       "checkedOn": "2026-12-07",
       "source": "https://cdn.eaglercraft.net/objects/dl/1.8.8-wasm/eaglercraft1-8-wasm-db898c5e.zip",
       "upstreamSha256": "db898c5ead5f00872123e57835f75d7cd14d08b80af1ba81f1bfe595bfc7a65b",
-      "localSha256": "0d3e46141ff23dbf737f92eca55422aa36b5721eaa37281e6981bf09a70a9d2f",
-      "bytes": 17175135
+      "localSha256": "3edc577ee5168efea879d3a9f44b3e0efba473814223d929d1e9d3b50312799d",
+      "bytes": 17175201
     },
     {
       "version": "26.2",
       "file": "games/minecraft/clients/26.2.html",
       "source": "https://cdn.eaglercraft.net/objects/dl/26.2/eaglercraft26-2-6eda6918.zip",
       "upstreamSha256": "a47be1b2f9e42acb0b427567ee97ecd80a734a45acd41212676102b2cd1860c8",
-      "localSha256": "af2fe0acce434de3ee04fbf70a43382443528fe935035efcbc9bf2feb971a773",
-      "bytes": 77579778
+      "localSha256": "eb9ba720838319b3eeb5a848ef1788b93823176b8695ad1517a1779fd456c029",
+      "bytes": 77579846
     },
     {
       "version": "26.3",
       "file": "games/minecraft/clients/26.3.html",
       "source": "https://cdn.eaglercraft.net/objects/dl/26.3/eaglercraft26-3-6eda6918.zip",
       "upstreamSha256": "6d3b6c3419f1da310e51edd8bc071813d17119d1b1e20db44fb5561fabb27866",
-      "localSha256": "a32aa86a1290455faaa23ea0c5a047184b7acd0dd0bbf9e8ba0a85b8430ca9c0",
-      "bytes": 79422704
+      "localSha256": "ce2ff4ffcf579f17828323a30f13cd43ec4d38c49bde940109df5cafeafbfe68",
+      "bytes": 79422772
     },
     {
       "version": "1.12.2",
