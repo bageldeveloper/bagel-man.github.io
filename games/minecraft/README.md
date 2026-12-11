@@ -19,7 +19,7 @@ Builds come from the downloads published by [Eaglercraft](https://eaglercraft.co
 
 `client-sources.json` records download URLs, original download-content hashes, and the hashes of the local files. Imported clients receive runtime-only indexing metadata and the site's analytics tag. Newer clients use separate world database names so they cannot overwrite the preserved 1.12 world's database. The 1.5 download's unrelated Google Drive document title is replaced with its game title.
 
-The three former game URLs redirect to the new page with the corresponding version selected. The original 1.5 directory and other assets remain available. The sitemap lists the version landing pages.
+The three former game URLs redirect to the launcher with the corresponding version selected. The original 1.5 directory and other assets remain available. The sitemap lists the launcher.
 
 The offline bundle retains 1.5.2 and 1.12.2 in its version selector, matching its previous focus while keeping the large modern clients out of the size-limited bundle.
 

@@ -118,7 +118,10 @@ for (const key of [...roster.required, ...roster.excluded, ...roster.priority, .
 }
 assert.deepEqual(config.versions.filter(version => version.offlineBundle).map(version => version.id), ["1.5.2", "1.12.2"]);
 const sitemap = fs.readFileSync(path.join(root, "bagelcomics-com-sitemap.xml"), "utf8");
+assert.ok(sitemap.includes(`<loc>https://bagelcomics.com/${launcher}</loc>`));
 for (const version of catalog.Minecraft.versions) {
-  assert.ok(sitemap.includes(`<loc>https://bagelcomics.com/games/minecraft/${version.slug}/</loc>`));
+  const landingPage = `games/minecraft/${version.slug}/`;
+  assert.ok(!sitemap.includes(`<loc>https://bagelcomics.com/${landingPage}</loc>`));
+  assert.ok(!fs.existsSync(path.join(root, landingPage, "index.html")));
 }
 console.log("Minecraft checks passed: standard site template, 1.12 relay and storage, five verified clients, redirects, sitemap, and offline roster.");
