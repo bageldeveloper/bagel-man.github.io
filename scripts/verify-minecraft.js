@@ -121,6 +121,7 @@ const sitemap = fs.readFileSync(path.join(root, "bagelcomics-com-sitemap.xml"), 
 assert.ok(sitemap.includes(`<loc>https://bagelcomics.com/${launcher}</loc>`));
 for (const version of catalog.Minecraft.versions) {
   const landingPage = `games/minecraft/${version.slug}/`;
+  assert.ok(!template.includes(`href="${version.slug}/"`));
   assert.ok(!sitemap.includes(`<loc>https://bagelcomics.com/${landingPage}</loc>`));
   assert.ok(!fs.existsSync(path.join(root, landingPage, "index.html")));
 }
